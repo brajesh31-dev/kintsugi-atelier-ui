@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-print-repeat",
+  "version": "0.1.0",
+  "description": "Repeat three original vector motifs, adjust ink and rotation, and export the exact vector print proof.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "print-repeat.css",
+    "print-repeat.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "print-repeat"
+  }
+}
