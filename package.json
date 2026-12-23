@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/kintsugi-atelier-ui",
+  "version": "0.1.0",
+  "description": "Six original manga craft atelier controls with actual local palette, geometry and export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "glaze-mixer",
+    "golden-seams",
+    "fold-sketch",
+    "weave-draft",
+    "print-repeat",
+    "material-list"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "craft",
+    "geometry",
+    "ui"
+  ]
+}
