@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-material-list",
+  "version": "0.1.0",
+  "description": "Original craft project checklist with bounded quantities, undo, totals and JSON export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "material-list.css",
+    "material-list.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "material-list"
+  }
+}
