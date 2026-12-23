@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-fold-sketch",
+  "version": "0.1.0",
+  "description": "Original digital paper symmetry sketch with exact reflection and SVG export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "fold-sketch.css",
+    "fold-sketch.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "fold-sketch"
+  }
+}
