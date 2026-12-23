@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-weave-draft",
+  "version": "0.1.0",
+  "description": "A digital 6 \u00d7 6 weaving draft with actual crossing order, colors, checker/twill presets, undo and SVG export. No physical loom instructions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "weave-draft.css",
+    "weave-draft.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "weave-draft"
+  }
+}
