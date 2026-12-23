@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-glaze-mixer",
+  "version": "0.1.0",
+  "description": "Digital RGB color interpolation on a ceramic-inspired tile and actual CSS export. Not a physical glaze recipe.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "glaze-mixer.css",
+    "glaze-mixer.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "glaze-mixer"
+  }
+}
