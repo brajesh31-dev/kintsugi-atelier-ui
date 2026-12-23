@@ -1,0 +1,4 @@
+# Kintsugi Atelier design
+A sunlit craft-workshop manga with warm paper, moss green, terracotta clay and subdued gold framing. Original expressive artisans interact with real craft-inspired objects: tile samples, an illustrated dish, folded paper, a woven draft, a pattern print and a materials shelf. The anthology uses horizontal printed chapter leaves and local workbench previews.
+
+Actual state drives the art. Color tiles use computed RGB values; decorative seam vectors are selected and exported; reflected grid positions are computed from original marks; wrapping thread crossings use an exact layered vector order; print repeats use explicit rotation and coordinates; checklist counts produce exact totals. Every tool is independent, native keyboard and touch friendly, local, and supports reduced motion. No physical material recipes or purchase advice.
