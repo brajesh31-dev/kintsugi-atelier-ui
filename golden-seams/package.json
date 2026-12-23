@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/atelier-golden-seams",
+  "version": "0.1.0",
+  "description": "Select pre-drawn decorative SVG seam paths and surface tint; export active paths. A fictional digital decoration, not restoration instructions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "golden-seams.css",
+    "golden-seams.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kintsugi-atelier-ui.git",
+    "directory": "golden-seams"
+  }
+}
