@@ -1,4 +1,69 @@
-# Block Print
-Repeat three original vector motifs, adjust ink and rotation, and export the exact vector print proof.
+# Print Repeat / Block Pattern
 
-Standalone local files and original artwork; no runtime dependencies.
+[Standalone component](index.html) · [Runtime](print-repeat.js) · [Stylesheet](print-repeat.css) · [Manifest](package.json) · [Collection design](../DESIGN.md)
+
+## Contents
+- [Integration](#integration)
+- [Native interaction contract](#native-interaction-contract)
+- [Control behavior](#control-behavior)
+- [Verification](#verification)
+- [Distribution](#distribution)
+
+## Integration
+
+The standalone page is a framework-free native DOM control, with one classic self-running script. Its fixed host selector is `#print`. Load the complete existing [index.html](index.html) host, keep its actual IDs and local asset paths, and attach stylesheet/runtime when host exists. The original uses existing native events; there is no exported JS class, custom element, public mount/destroy API, or custom event. Dynamic nodes are built once, so avoid duplicate script loads or multiple roots with the same ID. Separate standalone pages/iframes give isolation because selectors and stylesheet are page-based.
+
+```html
+<link rel="stylesheet" href="print-repeat.css">
+<!-- Include the complete existing host with id="print" from index.html. -->
+<script src="print-repeat.js" defer></script>
+```
+
+This outline is not a partial replacement for required HTML. It points to the complete original host. Consumers should read native input values and the actual rendered DOM outputs after the existing handler runs. A listener on the root may observe native bubbling inputs/clicks; if observing state after nested handlers, defer reading until rendering completes. Do not assume every user action emits a model event. A custom adapter would be a new integration, not part of original source. No custom event or event.detail payload is claimed.
+
+## Native interaction contract
+
+| Native input or rendered state | Meaning |
+| --- | --- |
+| #motif | Native select leaf, diamond or petal. |
+| #ink | Native color hex. |
+| #repeat | Integer native range2–6, repeat across square sheet. |
+| #rotation | Native select numeric0/45/90 degrees. |
+| #alternate | Native button aria-pressed representing checkerboard alternate half-turn. |
+| #motifs path[data-angle], #count | Actual path angle and total n² impressions. |
+
+## Control behavior
+
+### Repeat geometry and orientation
+
+Three original fixed vector motifs leaf, diamond, petal (stored SVG path data). Square sheet360×360 with repeat n across rows and columns (2–6). Default leaf, color#597654, repeat3→9 positions, rotation0, alternate false. Cell size360/n, each motif centered at (column+0.5)×cellsize,(row+0.5)×cellsize and scaled by cellsize/65. Rotation uses selected angle0/45/90 plus180 when alternate true and (row+column) odd (zero-based). With n4, rotation45 and alternate, 16 impressions including8 rotated225° and8 rotated45°. Odd n yields floor(n²/2) alternate cells because start parity even. Angles stored in data-angle exact numeric string, not reduced modulo360 (e.g. 90+180=270). This is a decorative geometry model, not printing registration tolerance, scale-to-inch calibration, physical ink recipe, stamping sequence, safety guidance or seamless repeat edge guarantee. No custom path upload, arbitrary sheet sizes, variable spacing or multi-color motif engine.
+
+### Host and state contract
+
+Keep #sheet inline SVG viewBox0 0 360 360 with width/height360 and #sheet-title, #motifs empty generated group, #motif select, #ink native color, #repeat range min2 max6 default3, #repeat-out, #rotation select, #alternate native button, #count,#speech,#status,#reset/#export. Script rebuilds n² path elements every render, assigns d from chosen fixed motif, transform translate rotate scale, stroke-color, no fill, stroke-width2.5 and rounded joins/caps, data-angle. Motif/rotation native change, ink/repeat native input, alternate/reset/export native click. Reset restores leaf, color,3,0,alternate false. No exported model methods, custom event or snapshot return. Consumer can inspect actual native fields, alternate aria-pressed and generated data-angle values after render. Do not change path d manually as supported model input; next render will rebuild original paths. Duplicate script loads may duplicate handlers even though render rebuilds group.
+
+### Existing SVG export
+
+Export XMLSerializer serializes #sheet directly, includes original standalone SVG, generated motif paths and transform/stroke attributes, creates image/svg+xml Blob with filename atelier-block-print.svg and temporary URL revoked after one second. It does not include companion raster illustration, interface controls, ink pigment information or print dimensions beyond SVG source geometry. Status downloaded indicates request, not verified save or publication. SVG path data originates original supplied source, not new art generated by documentation. No export or SVG construction executed in this guide pass. Public code-only distribution must keep gallery/raster art separate and separately review original vector paths; preserve source gallery and do not infer rights or registration from export filename.
+
+### Keyboard and troubleshooting
+
+Native motif/rotation selects, color picker, repeat range, alternate/Reset/Export support keyboard/touch. #repeat-out shows n, count indicates n² impressions and speech repeats actual count, aria-pressed identifies alternate. SVG role image title names decorative sheet; individual path angles not exposed as separate focusable nodes, but input labels state actual setup. Reduced motion does not alter geometry. If user chooses n6 count36 correct not six. If alternate toggled yet symmetrical diamond appears unchanged, visual symmetry can mask half-turn but data-angle remains accurate. If motif size decreases as repeat increases, expected normalized cell fit. If angles read225 with chosen45, checkerboard rule intentionally adds180. Reset disables alternate and restores9. No physical print accuracy, real material preparation or safety validation; this is a digital pattern design reference only. Real production needs independent material/process requirements.
+
+## Verification
+
+The existing [component-specific browser test](../tools/test-print.cjs) contains assertions for:
+
+- Initial 9 impression paths; repeat4 gives16; 45° alternate gives8 data-angle225.
+- Existing SVG file test confirms16 paths and rotate(225), reset9.
+- Artwork decode, viewport fit and page errors.
+
+During this documentation pass the exact existing source was inspected, the component JavaScript passed Node syntax validation, and relative links were validated against the baseline tree. No browser test execution, audio generation or playback, registry submission, physical crafting, material or repair-safety validation, or accessibility certification is claimed here. The linked test describes intended checks; it is not evidence of a fresh successful run.
+
+## Distribution
+
+Reserved package identity: `@brajesh31-dev/atelier-print-repeat`, baseline version 0.1.0. [Original code license](LICENSE). Existing gallery pictures: [block-printer.webp](assets/block-printer.webp).
+
+This control is a candidate for future original-code-only JS/CSS/types packaging. The baseline manifest includes artwork and is therefore not an appropriate public code-only allowlist. The user defers public npm publication. Any approved future distribution must verify the exact allowlist, exclude artwork, and test the artifact and installation. The complete illustrated demo remains in source/Pages; any consumer of code-only runtime must provide its own authorized host artwork and matching original DOM structure. A reserved name is not evidence of a registry release.
+
+The repository's [local archive test](../tools/verify-pack.sh) and [suite orchestration](../tools/verify-all.cjs) are source references, not new publication evidence. Use the repository source for local integration now; an actual package installation command should be issued only for a verified approved archive or registry publication.
