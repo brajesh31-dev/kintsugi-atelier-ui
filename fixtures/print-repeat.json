@@ -1,0 +1,250 @@
+{
+  "slug": "print-repeat",
+  "targetId": "print",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#motif",
+      "kind": "value",
+      "value": "leaf"
+    },
+    {
+      "selector": "#repeat",
+      "kind": "value",
+      "value": "3"
+    },
+    {
+      "selector": "#rotation",
+      "kind": "value",
+      "value": "0"
+    },
+    {
+      "selector": "#alternate",
+      "kind": "attribute",
+      "attribute": "aria-pressed",
+      "value": "false"
+    },
+    {
+      "selector": "#motifs path",
+      "kind": "count",
+      "value": 9
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "9 IMPRESSIONS"
+    },
+    {
+      "selector": "#motifs path:nth-of-type(1)",
+      "kind": "attribute",
+      "attribute": "data-angle",
+      "value": "0"
+    },
+    {
+      "selector": "#motifs path:nth-of-type(2)",
+      "kind": "attribute",
+      "attribute": "data-angle",
+      "value": "0"
+    }
+  ],
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#repeat",
+      "expect": [
+        {
+          "selector": "#motif",
+          "kind": "value",
+          "value": "leaf"
+        },
+        {
+          "selector": "#repeat",
+          "kind": "value",
+          "value": "6"
+        },
+        {
+          "selector": "#rotation",
+          "kind": "value",
+          "value": "0"
+        },
+        {
+          "selector": "#alternate",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#motifs path",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "36 IMPRESSIONS"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "0"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(2)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "0"
+        }
+      ],
+      "value": "End"
+    },
+    {
+      "action": "select",
+      "selector": "#rotation",
+      "expect": [
+        {
+          "selector": "#motif",
+          "kind": "value",
+          "value": "leaf"
+        },
+        {
+          "selector": "#repeat",
+          "kind": "value",
+          "value": "6"
+        },
+        {
+          "selector": "#rotation",
+          "kind": "value",
+          "value": "90"
+        },
+        {
+          "selector": "#alternate",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#motifs path",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "36 IMPRESSIONS"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "90"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(2)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "90"
+        }
+      ],
+      "value": "90"
+    },
+    {
+      "action": "click",
+      "selector": "#alternate",
+      "expect": [
+        {
+          "selector": "#motif",
+          "kind": "value",
+          "value": "leaf"
+        },
+        {
+          "selector": "#repeat",
+          "kind": "value",
+          "value": "6"
+        },
+        {
+          "selector": "#rotation",
+          "kind": "value",
+          "value": "90"
+        },
+        {
+          "selector": "#alternate",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "true"
+        },
+        {
+          "selector": "#motifs path",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "36 IMPRESSIONS"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "90"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(2)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "270"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#motif",
+          "kind": "value",
+          "value": "leaf"
+        },
+        {
+          "selector": "#repeat",
+          "kind": "value",
+          "value": "3"
+        },
+        {
+          "selector": "#rotation",
+          "kind": "value",
+          "value": "0"
+        },
+        {
+          "selector": "#alternate",
+          "kind": "attribute",
+          "attribute": "aria-pressed",
+          "value": "false"
+        },
+        {
+          "selector": "#motifs path",
+          "kind": "count",
+          "value": 9
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "9 IMPRESSIONS"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "0"
+        },
+        {
+          "selector": "#motifs path:nth-of-type(2)",
+          "kind": "attribute",
+          "attribute": "data-angle",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}
