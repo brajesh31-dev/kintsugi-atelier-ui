@@ -129,3 +129,7 @@ The existing original code [MIT license](LICENSE) retains authorship. Generated 
 ## Installable original-code previews
 
 The [distribution guide](docs/DISTRIBUTION.md) covers the six individual atelier-prefixed packages, umbrella entry points, native DOM observation types, exact archive verification and public npm staging deferral. The original illustrated gallery remains separate; no invented event API or physical material guidance is included. Availability is asserted only after publication verification.
+
+### Verified v0.1.0 original-code distribution
+
+All six original atelier-prefixed control packages and umbrella are verified public through GitHub Packages. [Seven named prereleases](https://github.com/brajesh31-dev/kintsugi-atelier-ui/releases) have all 21 exact attachments verified. [Publication run](https://github.com/brajesh31-dev/kintsugi-atelier-ui/actions/runs/51981332634) · [Durable archive inventory](docs/STAGING-INVENTORY.md) · [Distribution guide](docs/DISTRIBUTION.md). Fourteen public npm archives remain stage-ready only, none submitted. Type-only observations document the actual native DOM, not invented events. Original source/art unchanged; CDN bytes unverified.
