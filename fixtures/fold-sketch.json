@@ -1,0 +1,184 @@
+{
+  "slug": "fold-sketch",
+  "targetId": "fold",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#axis",
+      "kind": "value",
+      "value": "vertical"
+    },
+    {
+      "selector": "#grid",
+      "kind": "attribute",
+      "attribute": "data-axis",
+      "value": "vertical"
+    },
+    {
+      "selector": "#grid button[data-original=\"true\"]",
+      "kind": "count",
+      "value": 0
+    },
+    {
+      "selector": "#grid button[data-filled=\"true\"]",
+      "kind": "count",
+      "value": 0
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "0 MARKED / 25"
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "#clear",
+      "kind": "disabled",
+      "value": true
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Mark row 1 column 2\"]",
+      "expect": [
+        {
+          "selector": "#axis",
+          "kind": "value",
+          "value": "vertical"
+        },
+        {
+          "selector": "#grid",
+          "kind": "attribute",
+          "attribute": "data-axis",
+          "value": "vertical"
+        },
+        {
+          "selector": "#grid button[data-original=\"true\"]",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#grid button[data-filled=\"true\"]",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 MARKED / 25"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Mark row 1 column 4\"]",
+          "kind": "attribute",
+          "attribute": "data-filled",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "action": "select",
+      "selector": "#axis",
+      "expect": [
+        {
+          "selector": "#axis",
+          "kind": "value",
+          "value": "both"
+        },
+        {
+          "selector": "#grid",
+          "kind": "attribute",
+          "attribute": "data-axis",
+          "value": "both"
+        },
+        {
+          "selector": "#grid button[data-original=\"true\"]",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#grid button[data-filled=\"true\"]",
+          "kind": "count",
+          "value": 4
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "4 MARKED / 25"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "button[aria-label=\"Mark row 5 column 4\"]",
+          "kind": "attribute",
+          "attribute": "data-filled",
+          "value": "true"
+        }
+      ],
+      "value": "both"
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#axis",
+          "kind": "value",
+          "value": "both"
+        },
+        {
+          "selector": "#grid",
+          "kind": "attribute",
+          "attribute": "data-axis",
+          "value": "both"
+        },
+        {
+          "selector": "#grid button[data-original=\"true\"]",
+          "kind": "count",
+          "value": 0
+        },
+        {
+          "selector": "#grid button[data-filled=\"true\"]",
+          "kind": "count",
+          "value": 0
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "0 MARKED / 25"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#clear",
+          "kind": "disabled",
+          "value": true
+        }
+      ]
+    }
+  ]
+}
