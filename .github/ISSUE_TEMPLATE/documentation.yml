@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Correct an actual source/API/output or release scope claim.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing document and exact revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Existing inaccurate or missing guidance and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Accurate replacement
+      description: Preserve six chapters/art/source, no invented custom events, distinguish digital from physical craft, source/live/code-only scope.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source/link/test evidence
+      description: No private information or unauthorized materials.
