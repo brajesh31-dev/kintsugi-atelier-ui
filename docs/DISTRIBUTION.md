@@ -8,14 +8,14 @@ The controls are digital design exercises, not instructions for mixing physical 
 
 ## Exact preview scope
 
-| Destination | Scope | Candidate archives |
+| Destination | Scope | Archives |
 |---|---|---:|
 | GitHub Packages | @brajesh31-dev | 7 |
 | Named preview releases | This repository | 7 |
 | Personal npm stage-ready | @brajesh31 | 7 |
 | Organization npm stage-ready | @brajesh31-dev | 7 |
 
-The intended version is 0.1.0. Existing component package names intentionally use the `atelier-` prefix; the umbrella is `kintsugi-atelier-ui`. Confirm each exact scoped package version is actually available before installing. GitHub Packages and public npm are separate registries; public npm submission remains deferred.
+Version 0.1.0 is verified public on GitHub Packages only. Existing component package names intentionally use the `atelier-` prefix; the umbrella is `kintsugi-atelier-ui`. Confirm each exact scoped package version is actually available before installing. GitHub Packages and public npm are separate registries; public npm submission remains deferred.
 
 | Component and guide | Umbrella subpath | Individual GitHub Packages install |
 |---|---|---|
@@ -63,3 +63,7 @@ The owner requested that actual public npm submissions wait because of staging r
 ## Privacy, security and rights
 
 The material list holds local user-entered labels/counts, and decorative proof exports contain local selected geometry/text. Do not enter sensitive or real procurement information into examples; inspect exports before sharing. The color and craft controls do not determine physical material properties or safety. [Security](../SECURITY.md) · [Privacy](privacy.md) · [Integration](integration.md) · [Testing](testing.md) · [Governance](governance.md). Only the code and derived observation declarations are included under the original MIT software license. Exact integrity does not establish unrelated rights or physical material suitability.
+
+## Verified publication
+
+Exact source commit `8e3f225c01ce92574f3e2d76a26ffc7f295f3839` passed all four hosted quality checks. Seven public GitHub Packages linked to this repository and seven named prereleases were verified. Every one of the 21 release attachment hashes and sizes matched local evidence, and the [publication run](https://github.com/brajesh31-dev/kintsugi-atelier-ui/actions/runs/51981332634) passed all eight jobs. The [durable archive inventory](STAGING-INVENTORY.md) stores the 21 exact archives, including fourteen unsubmitted public npm scope archives. Seven live sitemap and canonical routes verified; direct CDN bytes remain unverified because of network policy.
