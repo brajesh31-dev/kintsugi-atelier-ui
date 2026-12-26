@@ -1,0 +1,232 @@
+{
+  "slug": "golden-seams",
+  "targetId": "seams",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#surface-color",
+      "kind": "value",
+      "value": "#b3c7ab"
+    },
+    {
+      "selector": "#surface",
+      "kind": "attribute",
+      "attribute": "fill",
+      "value": "#b3c7ab"
+    },
+    {
+      "selector": "#paths path[data-active=\"true\"]",
+      "kind": "count",
+      "value": 2
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "2 / 5 SEAMS"
+    },
+    {
+      "selector": "path[data-seam=\"north\"]",
+      "kind": "attribute",
+      "attribute": "data-active",
+      "value": "true"
+    },
+    {
+      "selector": "path[data-seam=\"east\"]",
+      "kind": "attribute",
+      "attribute": "data-active",
+      "value": "false"
+    },
+    {
+      "selector": "path[data-seam=\"south\"]",
+      "kind": "attribute",
+      "attribute": "data-active",
+      "value": "true"
+    },
+    {
+      "selector": "path[data-seam=\"west\"]",
+      "kind": "attribute",
+      "attribute": "data-active",
+      "value": "false"
+    },
+    {
+      "selector": "path[data-seam=\"inner\"]",
+      "kind": "attribute",
+      "attribute": "data-active",
+      "value": "false"
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#choices button:nth-of-type(2)",
+      "expect": [
+        {
+          "selector": "#surface-color",
+          "kind": "value",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#surface",
+          "kind": "attribute",
+          "attribute": "fill",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#paths path[data-active=\"true\"]",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "3 / 5 SEAMS"
+        },
+        {
+          "selector": "path[data-seam=\"north\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"east\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"south\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"west\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        },
+        {
+          "selector": "path[data-seam=\"inner\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "action": "press",
+      "selector": "#choices button:nth-of-type(1)",
+      "expect": [
+        {
+          "selector": "#surface-color",
+          "kind": "value",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#surface",
+          "kind": "attribute",
+          "attribute": "fill",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#paths path[data-active=\"true\"]",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 / 5 SEAMS"
+        },
+        {
+          "selector": "path[data-seam=\"north\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        },
+        {
+          "selector": "path[data-seam=\"east\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"south\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"west\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        },
+        {
+          "selector": "path[data-seam=\"inner\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        }
+      ],
+      "value": "Space"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#surface-color",
+          "kind": "value",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#surface",
+          "kind": "attribute",
+          "attribute": "fill",
+          "value": "#b3c7ab"
+        },
+        {
+          "selector": "#paths path[data-active=\"true\"]",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "2 / 5 SEAMS"
+        },
+        {
+          "selector": "path[data-seam=\"north\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"east\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        },
+        {
+          "selector": "path[data-seam=\"south\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "true"
+        },
+        {
+          "selector": "path[data-seam=\"west\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        },
+        {
+          "selector": "path[data-seam=\"inner\"]",
+          "kind": "attribute",
+          "attribute": "data-active",
+          "value": "false"
+        }
+      ]
+    }
+  ]
+}
