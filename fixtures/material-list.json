@@ -1,0 +1,232 @@
+{
+  "slug": "material-list",
+  "targetId": "ledger",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#items .item",
+      "kind": "count",
+      "value": 2
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "6 / 9 UNITS READY"
+    },
+    {
+      "selector": "#progress",
+      "kind": "property",
+      "property": "value",
+      "value": 6
+    },
+    {
+      "selector": "#progress",
+      "kind": "property",
+      "property": "max",
+      "value": 9
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    },
+    {
+      "selector": "#export",
+      "kind": "disabled",
+      "value": false
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Increase ready quantity for Example: paper squares\"]",
+      "expect": [
+        {
+          "selector": "#items .item",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "7 / 9 UNITS READY"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 7
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "max",
+          "value": 9
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#export",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove material 2\"]",
+      "expect": [
+        {
+          "selector": "#items .item",
+          "kind": "count",
+          "value": 1
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "4 / 6 UNITS READY"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 4
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "max",
+          "value": 6
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        },
+        {
+          "selector": "#export",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#items .item",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "7 / 9 UNITS READY"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 7
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "max",
+          "value": 9
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#export",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "fill",
+      "selector": "#name",
+      "expect": [
+        {
+          "selector": "#items .item",
+          "kind": "count",
+          "value": 2
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "7 / 9 UNITS READY"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 7
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "max",
+          "value": 9
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#export",
+          "kind": "disabled",
+          "value": false
+        }
+      ],
+      "value": "Craft ribbon"
+    },
+    {
+      "action": "click",
+      "selector": "#form button[type=submit]",
+      "expect": [
+        {
+          "selector": "#items .item",
+          "kind": "count",
+          "value": 3
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "7 / 13 UNITS READY"
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "value",
+          "value": 7
+        },
+        {
+          "selector": "#progress",
+          "kind": "property",
+          "property": "max",
+          "value": 13
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": true
+        },
+        {
+          "selector": "#export",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
