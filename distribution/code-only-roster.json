@@ -1,0 +1,121 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "5dc0c925ee931c303c9fd6b5260291c0c0a4f5bf",
+  "controls": [
+    {
+      "slug": "glaze-mixer",
+      "name": "Glaze Library",
+      "description": "Digital RGB color interpolation on a ceramic-inspired tile and actual CSS export. Not a physical glaze recipe.",
+      "files": [
+        {
+          "path": "glaze-mixer/glaze-mixer.js",
+          "sha256": "7a21deda4f259cfbc9deddb4b3cef614fcdb1f379e3abef0da4932ecb6e2e61a"
+        },
+        {
+          "path": "glaze-mixer/glaze-mixer.css",
+          "sha256": "2a735cb857f6ea6540d9a7aed39ececb2e87805c5064e79cb80dd98fc81743ab"
+        },
+        {
+          "path": "types/glaze-mixer.d.ts",
+          "sha256": "e0624dc5f149473c0874ab330c73c95a36cb1817ab6e32d9738c6041ce20ba38"
+        }
+      ]
+    },
+    {
+      "slug": "golden-seams",
+      "name": "Golden Lines",
+      "description": "Select pre-drawn decorative SVG seam paths and surface tint; export active paths. A fictional digital decoration, not restoration instructions.",
+      "files": [
+        {
+          "path": "golden-seams/golden-seams.js",
+          "sha256": "386519f5506f592da7a9ffe9d2d0e98c0ead3bd3c751a8feb9373688f0f58088"
+        },
+        {
+          "path": "golden-seams/golden-seams.css",
+          "sha256": "4ea901ad3ae9f091280bb374add6429d9abc192fecd16b3356182db502566042"
+        },
+        {
+          "path": "types/golden-seams.d.ts",
+          "sha256": "8f65fded0c8f64f28033ec64fa652cd3812d74d09bb3ea26bd2ca21747b478dd"
+        }
+      ]
+    },
+    {
+      "slug": "fold-sketch",
+      "name": "Fold Sketch",
+      "description": "Original digital paper symmetry sketch with exact reflection and SVG export.",
+      "files": [
+        {
+          "path": "fold-sketch/fold-sketch.js",
+          "sha256": "fd57555ed5e809b42444288a638add1aa8927785970b9872b000bd59b27a079c"
+        },
+        {
+          "path": "fold-sketch/fold-sketch.css",
+          "sha256": "916c5153875fc98ffeb7876ba0eaa6835e78109f5018814fed3ad28e1017075a"
+        },
+        {
+          "path": "types/fold-sketch.d.ts",
+          "sha256": "2c03183c888fe2e6b9b7aec3e5a3b848590e6c6212426bd9b2bb8e0bb44c66dc"
+        }
+      ]
+    },
+    {
+      "slug": "weave-draft",
+      "name": "Thread Draft",
+      "description": "A digital 6 \u00d7 6 weaving draft with actual crossing order, colors, checker/twill presets, undo and SVG export. No physical loom instructions.",
+      "files": [
+        {
+          "path": "weave-draft/weave-draft.js",
+          "sha256": "d469f55a06f5f148121b19386986b3669fed553a823698388739cd110500fe9c"
+        },
+        {
+          "path": "weave-draft/weave-draft.css",
+          "sha256": "c94e883ad0ef1035ce08f510194c6d2fa5fed788eb46d1397d2fb46e2f17d4ad"
+        },
+        {
+          "path": "types/weave-draft.d.ts",
+          "sha256": "719e13fc6fcc2b1a0cb4fda20deab4d71ff30ccf44e86b9565cf356173b5f1dc"
+        }
+      ]
+    },
+    {
+      "slug": "print-repeat",
+      "name": "Block Print",
+      "description": "Repeat three original vector motifs, adjust ink and rotation, and export the exact vector print proof.",
+      "files": [
+        {
+          "path": "print-repeat/print-repeat.js",
+          "sha256": "5bd107e2beba0e3f02d24ac9a5d33f3c4b5516f0cfa1ffd38161f750ba5eb47f"
+        },
+        {
+          "path": "print-repeat/print-repeat.css",
+          "sha256": "a5697c96c9fd448ec0a73f37e30ab508192ffb7d49fd55ae8f3715f79d09e57e"
+        },
+        {
+          "path": "types/print-repeat.d.ts",
+          "sha256": "532109df90115ba44640b32325dffda778becc0c8d642cc2520f5a4ec02c4c97"
+        }
+      ]
+    },
+    {
+      "slug": "material-list",
+      "name": "Atelier Ledger",
+      "description": "Original craft project checklist with bounded quantities, undo, totals and JSON export.",
+      "files": [
+        {
+          "path": "material-list/material-list.js",
+          "sha256": "b240fcaa274ba209b85ba8f4fd298f8757f9610d109e9a55be675c38aea07741"
+        },
+        {
+          "path": "material-list/material-list.css",
+          "sha256": "a3de3ea09530d645ee5e28732592c3def19fe5f36c8970859cc62729bcce206b"
+        },
+        {
+          "path": "types/material-list.d.ts",
+          "sha256": "08f05057c075642e7e42547f23f43a4b750eb1abbd4f43bd9006c5c4a224baba"
+        }
+      ]
+    }
+  ],
+  "held": {}
+}
