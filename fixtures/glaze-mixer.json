@@ -1,0 +1,152 @@
+{
+  "slug": "glaze-mixer",
+  "targetId": "glaze",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#a",
+      "kind": "value",
+      "value": "#b86b51"
+    },
+    {
+      "selector": "#b",
+      "kind": "value",
+      "value": "#607c57"
+    },
+    {
+      "selector": "#mix",
+      "kind": "value",
+      "value": "50"
+    },
+    {
+      "selector": "#tile",
+      "kind": "attribute",
+      "attribute": "data-color",
+      "value": "#8c7454"
+    },
+    {
+      "selector": "#hex",
+      "kind": "text",
+      "value": "#8C7454"
+    },
+    {
+      "selector": "#mix-out",
+      "kind": "text",
+      "value": "50%"
+    }
+  ],
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#mix",
+      "expect": [
+        {
+          "selector": "#a",
+          "kind": "value",
+          "value": "#b86b51"
+        },
+        {
+          "selector": "#b",
+          "kind": "value",
+          "value": "#607c57"
+        },
+        {
+          "selector": "#mix",
+          "kind": "value",
+          "value": "100"
+        },
+        {
+          "selector": "#tile",
+          "kind": "attribute",
+          "attribute": "data-color",
+          "value": "#607c57"
+        },
+        {
+          "selector": "#hex",
+          "kind": "text",
+          "value": "#607C57"
+        },
+        {
+          "selector": "#mix-out",
+          "kind": "text",
+          "value": "100%"
+        }
+      ],
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#swap",
+      "expect": [
+        {
+          "selector": "#a",
+          "kind": "value",
+          "value": "#607c57"
+        },
+        {
+          "selector": "#b",
+          "kind": "value",
+          "value": "#b86b51"
+        },
+        {
+          "selector": "#mix",
+          "kind": "value",
+          "value": "0"
+        },
+        {
+          "selector": "#tile",
+          "kind": "attribute",
+          "attribute": "data-color",
+          "value": "#607c57"
+        },
+        {
+          "selector": "#hex",
+          "kind": "text",
+          "value": "#607C57"
+        },
+        {
+          "selector": "#mix-out",
+          "kind": "text",
+          "value": "0%"
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": [
+        {
+          "selector": "#a",
+          "kind": "value",
+          "value": "#b86b51"
+        },
+        {
+          "selector": "#b",
+          "kind": "value",
+          "value": "#607c57"
+        },
+        {
+          "selector": "#mix",
+          "kind": "value",
+          "value": "50"
+        },
+        {
+          "selector": "#tile",
+          "kind": "attribute",
+          "attribute": "data-color",
+          "value": "#8c7454"
+        },
+        {
+          "selector": "#hex",
+          "kind": "text",
+          "value": "#8C7454"
+        },
+        {
+          "selector": "#mix-out",
+          "kind": "text",
+          "value": "50%"
+        }
+      ]
+    }
+  ]
+}
