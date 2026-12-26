@@ -1,0 +1,188 @@
+{
+  "slug": "weave-draft",
+  "targetId": "weave",
+  "contract": "native-dom-state",
+  "initial": [
+    {
+      "selector": "#grid button",
+      "kind": "count",
+      "value": 36
+    },
+    {
+      "selector": "#grid button[data-top=\"warp\"]",
+      "kind": "count",
+      "value": 18
+    },
+    {
+      "selector": "#grid button[data-top=\"weft\"]",
+      "kind": "count",
+      "value": 18
+    },
+    {
+      "selector": "#count",
+      "kind": "text",
+      "value": "18 WARP / 18 WEFT"
+    },
+    {
+      "selector": "#grid button:nth-of-type(1)",
+      "kind": "attribute",
+      "attribute": "data-top",
+      "value": "warp"
+    },
+    {
+      "selector": "#undo",
+      "kind": "disabled",
+      "value": true
+    }
+  ],
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#grid button:nth-of-type(1)",
+      "expect": [
+        {
+          "selector": "#grid button",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#grid button[data-top=\"warp\"]",
+          "kind": "count",
+          "value": 17
+        },
+        {
+          "selector": "#grid button[data-top=\"weft\"]",
+          "kind": "count",
+          "value": 19
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "17 WARP / 19 WEFT"
+        },
+        {
+          "selector": "#grid button:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-top",
+          "value": "weft"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#twill",
+      "expect": [
+        {
+          "selector": "#grid button",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#grid button[data-top=\"warp\"]",
+          "kind": "count",
+          "value": 24
+        },
+        {
+          "selector": "#grid button[data-top=\"weft\"]",
+          "kind": "count",
+          "value": 12
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "24 WARP / 12 WEFT"
+        },
+        {
+          "selector": "#grid button:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-top",
+          "value": "weft"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": [
+        {
+          "selector": "#grid button",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#grid button[data-top=\"warp\"]",
+          "kind": "count",
+          "value": 17
+        },
+        {
+          "selector": "#grid button[data-top=\"weft\"]",
+          "kind": "count",
+          "value": 19
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "17 WARP / 19 WEFT"
+        },
+        {
+          "selector": "#grid button:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-top",
+          "value": "weft"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#checker",
+      "expect": [
+        {
+          "selector": "#grid button",
+          "kind": "count",
+          "value": 36
+        },
+        {
+          "selector": "#grid button[data-top=\"warp\"]",
+          "kind": "count",
+          "value": 18
+        },
+        {
+          "selector": "#grid button[data-top=\"weft\"]",
+          "kind": "count",
+          "value": 18
+        },
+        {
+          "selector": "#count",
+          "kind": "text",
+          "value": "18 WARP / 18 WEFT"
+        },
+        {
+          "selector": "#grid button:nth-of-type(1)",
+          "kind": "attribute",
+          "attribute": "data-top",
+          "value": "warp"
+        },
+        {
+          "selector": "#undo",
+          "kind": "disabled",
+          "value": false
+        }
+      ]
+    }
+  ]
+}
