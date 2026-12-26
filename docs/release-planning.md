@@ -17,3 +17,7 @@ Outputs are existing code-generated CSS palette, four decorative SVG geometry pr
 5. No new controls/repos, source/visual art mutation, physical repair/material guidance or audio output.
 
 See [testing](testing.md), [governance](governance.md), [license](../LICENSE).
+
+## Verified code-only preview outcome
+
+The exact reviewed source commit `8e3f225c01ce92574f3e2d76a26ffc7f295f3839` passed all four hosted gates and [release workflow](https://github.com/brajesh31-dev/kintsugi-atelier-ui/actions/runs/51981332634) passed all eight jobs. Six atelier-prefixed individual packages plus umbrella and their seven named prereleases were independently confirmed public; all 21 attachments match exact archive evidence. [Archive inventory](STAGING-INVENTORY.md) and [distribution guide](DISTRIBUTION.md) document actual names and source. Fourteen npm-scope archives remain prepared but unsubmitted. The original source/gallery remain unchanged.
