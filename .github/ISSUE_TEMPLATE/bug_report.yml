@@ -1,0 +1,42 @@
+name: Existing digital craft control bug
+description: Report a real defect in an existing chapter or gallery.
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing chapter and route
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Exact source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: Observed and expected digital model/output
+      description: Native DOM/readout, CSS/SVG/JSON, no physical recipe/safety recommendations.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Synthetic reproduction
+      description: Browser, width, input, motion preference, local or gallery.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Actual test evidence and limitations
+      description: No personal records, physical material instructions, protected artwork or real purchase data.
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Reporting safety
+      options:
+        - label: I omitted sensitive information and am not publicly disclosing a vulnerability.
+          required: true
